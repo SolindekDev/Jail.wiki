@@ -22,22 +22,23 @@ brew install golang-migrate git
 - [Git](https://git-scm.com/download/win)
 
 ## Build
-### Linux
+### Linux && macOS
 ```
 git clone https://github.com/SolindekDev/Jail
-cd Jail/Source
-./fast-jail-build.sh
-```
-### macOS
-```
-git clone https://github.com/SolindekDev/Jail
-cd Jail/Source
-./fast-build.sh
+cd Jail/Source/go
+./fast_build.sh
 ```
 ### Windows
 ```
 git clone https://github.com/SolindekDev/Jail
-cd Jail/Source
-./fast-build.bat
+cd Jail/Source/go
+./fast_build.bat
+```
+or you can build the newer version of **Jail**, but you need to download [vlang](https://vlang.io)
+
+```
+git clone https://github.com/SolindekDev/Jail
+cd Jail/Source/v
+./fast_build.bat
 ```
 
